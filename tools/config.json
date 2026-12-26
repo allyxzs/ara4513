@@ -1,0 +1,33 @@
+{
+ "n": 4513,
+ "name": "Cards & Decks Guide",
+ "function": "Interactive cards & decks guide with educational guidance, myths and truths and FAQs",
+ "palette": "#f0883e",
+ "layout": "bench",
+ "port": 45130,
+ "defaults": [
+  16.0,
+  4.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  12.0,
+  1.5,
+  12.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (card sessions)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"28\" y=\"34\" width=\"52\" height=\"72\" rx=\"8\" transform=\"rotate(-12 54 70)\" fill=\"none\" stroke=\"#f0883e\" stroke-width=\"6\"/><rect x=\"46\" y=\"20\" width=\"52\" height=\"72\" rx=\"8\" transform=\"rotate(10 72 56)\" fill=\"#f0883e\" opacity=\".28\" stroke=\"#f0883e\" stroke-width=\"6\"/><path d=\"M72 38 l6 12 13 2 -9 9 2 13 -12 -6 -12 6 2 -13 -9 -9 13 -2 Z\" fill=\"#f0883e\"/></svg>"
+}
