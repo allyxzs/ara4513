@@ -1,0 +1,10 @@
+name: ara4513
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cards & Decks Guide — Interactive cards & decks guide with educational guidance, myths and truths and FAQs (ARA 4513, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4513:
+    main: src/main.cr
